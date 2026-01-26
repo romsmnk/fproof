@@ -463,13 +463,13 @@
 .error-title {
   font-size: 1.75rem;
   font-weight: 700;
-  color: var(--color-error);
+  color: var(--error-color);
   margin-bottom: 1rem;
 }
 
 .error-description {
   font-size: 1rem;
-  color: var(--color-text-secondary);
+  color: var(--text-secondary);
   line-height: 1.6;
   margin-bottom: 2rem;
 }
@@ -504,7 +504,7 @@
 .error-details summary {
   cursor: pointer;
   font-weight: 600;
-  color: var(--color-text);
+  color: var(--text-primary);
   user-select: none;
   padding: 0.5rem;
   border-radius: var(--border-radius-sm);
@@ -512,13 +512,13 @@
 }
 
 .error-details summary:hover {
-  background-color: var(--color-background);
+  background-color: var(--border-color);
 }
 
 .error-hint {
   margin-top: 1rem;
   font-size: 0.875rem;
-  color: var(--color-text-secondary);
+  color: var(--text-secondary);
   font-weight: 600;
 }
 
@@ -526,7 +526,7 @@
   margin: 0.5rem 0 0 1.5rem;
   padding: 0;
   font-size: 0.875rem;
-  color: var(--color-text-secondary);
+  color: var(--text-secondary);
   line-height: 1.8;
 }
 
@@ -602,11 +602,47 @@
     background: #312e81;
   }
 
+  .option-button.correct {
+    background: #064e3b;
+  }
+
+  .option-button.incorrect {
+    background: #7f1d1d;
+  }
+
   .user-info {
     background: #312e81;
   }
 
   .email-value {
     color: #c7d2fe;
+  }
+
+  .answer-item.correct-answer {
+    background: #064e3b;
+  }
+
+  .answer-item.wrong-answer {
+    background: #7f1d1d;
+  }
+
+  .score-circle.pass {
+    background: #064e3b;
+  }
+
+  .score-circle.fail {
+    background: #7f1d1d;
+  }
+
+  .error-details {
+    background: #312e81;
+  }
+
+  .restart-button {
+    background: #312e81;
+  }
+
+  .restart-button:hover {
+    background: #4f46e5;
   }
 }
